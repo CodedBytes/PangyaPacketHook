@@ -159,3 +159,6 @@ Mantenho o opcode separado dos bytes do payload: nao o escrevo novamente no payl
 - Compile o hook para x86 SEMPRE; uma DLL x64 nao e compativel com esse alvo e faz o cliente fechar com exception e o trace de memoria no log.
 - Os dumps de rede podem conter dados da sessao, entao mantenha os logs privados e remova-os se for compartilhar alguma coisa.
 - Nao envie os opcodes demonstrativos a um servidor que nao esteja configurado para trata-los (Obviamente nao vai dar certo e vai ficar preso na tela de de waiting infinitamente, a menos que você feche com os botões de debug presentes na dll ou, no pior dos casos, travar o cliente todo e fechar sozinho).
+
+## Desenvolvimento
+Alguns protocolos, funções de memoria e controle de pacotes eu fiz na mão com o que eu já sabia, funções relacionadas ao ProjectG.exe já com unpack eu usei Claude Code junto do projeto REA(Reverse Engineer Anything) pra agiliziar as coisas.
